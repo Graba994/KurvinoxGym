@@ -1,0 +1,36 @@
+{
+    "graba": {
+        "friends": [
+            "mario",
+            "patryk"
+        ],
+        "pending_sent": [],
+        "pending_received": []
+    },
+    "mario": {
+        "friends": [
+            "graba",
+            "patryk"
+        ],
+        "pending_sent": [],
+        "pending_received": []
+    },
+    "patryk": {
+        "friends": [
+            "graba",
+            "mario"
+        ],
+        "pending_sent": [],
+        "pending_received": []
+    },
+    "asia": {
+        "friends": [],
+        "pending_sent": [],
+        "pending_received": []
+    },
+    "zmotywowana": {
+        "friends": [],
+        "pending_sent": [],
+        "pending_received": []
+    }
+}

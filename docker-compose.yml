@@ -1,0 +1,29 @@
+
+services:
+  # Definiujemy naszą główną i jedyną usługę - aplikację webową. Nazwijmy ją 'app'.
+  app:
+    # Mówimy Docker Compose, aby zbudował obraz na podstawie Dockerfile w bieżącym folderze ('.').
+    build: .
+    
+    # Nadajemy przyjazną nazwę naszemu kontenerowi.
+    container_name: kurvinox-gym-app
+
+    # Mapowanie portów:
+    # Chcemy, aby port 8080 na naszym komputerze (hoście) był przekierowany
+    # na port 80 wewnątrz kontenera (gdzie nasłuchuje Apache).
+    ports:
+      - "8080:80"
+
+    # Mapowanie wolumenów (najważniejsza część!):
+    # To zapewnia, że dane będą trwałe i zsynchronizowane.
+    volumes:
+      # Mapowanie 1: Synchronizuj folder 'data' z naszego komputera z folderem 'data' w kontenerze.
+      # Dzięki temu wszystkie pliki JSON zapisane przez aplikację w kontenerze
+      # pojawią się w folderze 'data' na Twoim komputerze i na odwrót.
+      # To chroni Twoje dane przed usunięciem kontenera!
+      - ./data:/var/www/html/data
+
+      # Mapowanie 2 (opcjonalne, ale bardzo przydatne do developmentu):
+      # Synchronizujemy cały kod aplikacji. Jeśli zmienisz jakiś plik .php na swoim komputerze,
+      # zmiana będzie natychmiast widoczna w działającym kontenerze, bez potrzeby przebudowywania obrazu.
+      - ./:/var/www/html

@@ -1,0 +1,741 @@
+{
+    "live_workout_id": "lw_20250822172227_d71d8c",
+    "owner_id": "patryk",
+    "coach_mode": true,
+    "participants": [
+        "patryk",
+        "graba",
+        "mario"
+    ],
+    "status": "finished",
+    "start_time": "2025-08-22T17:22:27+02:00",
+    "base_plan": {
+        "plan_id": "adhoc",
+        "plan_name": "Wsp\u00f3lny Trening Ad-Hoc",
+        "exercises": [
+            {
+                "exercise_id": 2,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 35,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 83,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 11,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 79,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 1,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 64,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 13,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 44,
+                "target_sets": []
+            },
+            {
+                "exercise_id": 12,
+                "target_sets": []
+            }
+        ]
+    },
+    "live_data": {
+        "patryk": [
+            {
+                "exercise_id": 2,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "20",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "8",
+                        "weight": "70",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "60",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 35,
+                "sets": [
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 83,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "70",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "100",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "110",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "4",
+                        "weight": "130",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "4",
+                        "weight": "110",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 11,
+                "sets": [
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 79,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 1,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "40",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "8",
+                        "weight": "45",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "4",
+                        "weight": "45",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 64,
+                "sets": [
+                    {
+                        "reps": "20",
+                        "weight": "12",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "16",
+                        "weight": "20",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "16",
+                        "weight": "20",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 13,
+                "sets": [
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 44,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "16",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "16",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "12",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 12,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "20",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "22.5",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "8",
+                        "weight": "27.5",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            }
+        ],
+        "graba": [
+            {
+                "exercise_id": 2,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "20",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "70",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "8",
+                        "weight": "80",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "5",
+                        "weight": "90",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 35,
+                "sets": [
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 83,
+                "sets": [
+                    {
+                        "reps": "20",
+                        "weight": "70",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "100",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "120",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "130",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 11,
+                "sets": [
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 79,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 1,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "40",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "70",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "8",
+                        "weight": "75",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "15",
+                        "weight": "45",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 64,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "20",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "20",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 13,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "12",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "12",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "12",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 44,
+                "sets": [
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 12,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "30",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "30",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "30",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "30",
+                        "status": "completed"
+                    }
+                ]
+            }
+        ],
+        "mario": [
+            {
+                "exercise_id": 2,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "20",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "8",
+                        "weight": "60",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 35,
+                "sets": [
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 83,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "70",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "70",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "110",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 11,
+                "sets": [
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "50",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 79,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "25",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 1,
+                "sets": [
+                    {
+                        "reps": "5",
+                        "weight": "40",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 64,
+                "sets": [
+                    {
+                        "reps": "20",
+                        "weight": "28",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "28",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "20",
+                        "weight": "28",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 13,
+                "sets": [
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 44,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "24",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "24",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "20",
+                        "status": "completed"
+                    }
+                ]
+            },
+            {
+                "exercise_id": 12,
+                "sets": [
+                    {
+                        "reps": "10",
+                        "weight": "30",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "30",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "10",
+                        "weight": "30",
+                        "status": "completed"
+                    },
+                    {
+                        "reps": "",
+                        "weight": "",
+                        "status": "pending"
+                    }
+                ]
+            }
+        ]
+    }
+}

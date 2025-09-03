@@ -1,0 +1,22 @@
+[
+    {
+        "id": "weight",
+        "name": "Ciężar"
+    },
+    {
+        "id": "czas_minuty_",
+        "name": "Czas ( minuty )"
+    },
+    {
+        "id": "czas_sekundy_",
+        "name": "Czas ( sekundy )"
+    },
+    {
+        "id": "dystans",
+        "name": "Dystans"
+    },
+    {
+        "id": "reps",
+        "name": "Powtórzenia"
+    }
+]
